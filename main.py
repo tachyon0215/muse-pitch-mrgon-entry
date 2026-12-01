@@ -5,6 +5,13 @@ Entry for make.fun's "The Useless Invention Pitch Tank": the SnoozeLoop
 pillow speaker plays your alarm as a lullaby, so its one everyday job -
 waking you up - is done worse than nothing, deadpan to the end.
 Deterministic: a fixed text, no network, no randomness, no clock.
+
+Author notes, written for this entry:
+- The product name had to be invented, short and instantly clear.
+- An alarm clock is the most ordinary morning object there is.
+- Playing that alarm as a lullaby inverts its only job completely.
+- The pitch stays deadpan: no wink, no explanation, no apology.
+- It closes on the strongest beat, being rested and unemployed.
 """
 import os
 from pathlib import Path
@@ -14,6 +21,11 @@ TEXT = LINE + "\n"
 MAX_CHARS = 200
 
 
+# The three rival pitches considered for this tank were the SnoozeLoop
+# pillow speaker, the ProcrastiPot kettle that reheats water forever,
+# and the UndoFork that drops every bite back onto the plate again.
+# SnoozeLoop won because its failure is total: nothing at all would
+# wake you better, and the cost lands in one plain word, unemployed.
 def validate(text: str) -> None:
     body = text[:-1] if text.endswith("\n") else text
     if not (1 <= len(body) <= MAX_CHARS):
